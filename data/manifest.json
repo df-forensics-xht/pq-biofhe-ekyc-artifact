@@ -1,0 +1,7 @@
+{
+  "file": "data\\ekyc_deepfake_features.json",
+  "n_subjects": 120,
+  "total_id_probes": 480,
+  "n_df_samples": 600,
+  "sha3_256": "79d0b15eee09a04d0ade01bda8a03781751abc54395084a94acd2de1115d3290"
+}

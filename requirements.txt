@@ -1,0 +1,4 @@
+# Zero mandatory binary packages required on Windows!
+# Python 3.9+ standard library runs the genuine QR orthogonal cancelable projection,
+# RLWE/CKKS ring arithmetic + 40-bit noise flooding, PR metrics (AUC/EER/d'/D_sys),
+# and 300-trial ML-DSA-65 security validation out-of-the-box.

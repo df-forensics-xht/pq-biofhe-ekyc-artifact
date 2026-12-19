@@ -1,0 +1,6 @@
+metric,value
+full_600_plaintext_auc,0.9859
+rlwe_subset_120_plaintext_auc,0.9894
+rlwe_subset_120_ckks_flooded_auc,0.9894
+max_score_perturbation_40bit_flood,5.014e-06
+pure_python_rlwe_score_ms_per_sample,1423.88
